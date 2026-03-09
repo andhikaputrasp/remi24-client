@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-minimal-bg: #212121;
+  --color-minimal-panel: #323232;
+  --color-minimal-teal: #0D7377;
+  --color-minimal-cyan: #14FFEC;
+}
+
+@layer base {
+  body {
+    @apply bg-minimal-bg text-slate-100 antialiased overflow-x-hidden;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Solid minimalist panels replacing pure glassmorphism */
+@utility glass-panel {
+  @apply bg-minimal-panel border border-white/5 shadow-2xl;
+}
+
+/* Playing card styling */
+@utility playing-card {
+  @apply bg-white text-slate-900 border border-slate-200 shadow-md rounded-xl flex items-center justify-center font-bold text-4xl select-none;
+}
